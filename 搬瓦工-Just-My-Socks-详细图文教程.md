@@ -1,6 +1,6 @@
-**无法加载图片访问：http://1t.click/bsae**
-
 这是为新手用户准备的搬瓦工 Just My Socks 详细图文购买教程
+
+**无法加载图片访问备用链接：http://1t.click/bsae**
 
 </br>
 </br>
@@ -102,7 +102,7 @@ Just My Socks 是搬瓦工官网刚推出的 shdowsocks 机场
 
 OK，此时你可以配置 Shadowsocks 来使用了，感受一下 CN2 GIA 的优质线路！
 
-`**注意：**Just My Socks 一共给了五组服务器地址，建议全部添加配置，以避免出现某个节点不可用的情况。`
+`**注意：** Just My Socks 一共给了五组服务器地址，建议全部添加配置，以避免出现某个节点不可用的情况。`
 
 </br>
 </br>
@@ -115,7 +115,7 @@ OK，此时你可以配置 Shadowsocks 来使用了，感受一下 CN2 GIA 的�
 
 **[Windows 版](https://justmysocks1.net/members/dist/windows-shadowsocks-4.1.6.zip)**    直达链接
 
-**[安卓 版](https://justmysocks1.net/members/dist/com.github.shadowsocks-4.7.4.apk) **       直达链接
+**[安卓 版](https://justmysocks1.net/members/dist/com.github.shadowsocks-4.7.4.apk)**       直达链接
 
 **[IOS 版](https://justmysocks1.net/members/dist/ios-potatso-lite-2.4.0.ipa)**        直达
 
