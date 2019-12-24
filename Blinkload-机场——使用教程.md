@@ -31,11 +31,11 @@ Blinkload 自己开发的客户端和面板，将 SS/SSR/V2Ray 的配置操作�
 
 Blinkload 目前提供了五类套餐
 
-* **Silver**     （适合轻量用户）
-* **Platinum**   （适合中度使用用户）
-* **Ultimate**   （适合对稳定性有追求的用户，独享 IPLC 内网专线）
-* **Business**   （适合中小企业多设备使用）
-* **其他套餐**    （3日试用套餐，流量叠加包）
+* **Silver**      23.3 元 /月 （适合轻量用户）
+* **Platinum**    33.3 元 /月 （适合中度使用用户）
+* **Ultimate**    54.9 元 /月 （适合对稳定性有追求的用户，独享 IPLC 内网专线）
+* **Business**    107.3 元 /月 （适合中小企业多设备使用）
+* **其他套餐**                （3日试用套餐，流量叠加包）
 
 分别适用于不同使用程度的用户。全部套餐都可用28+个Shadowsocks节点，其中Ultimate套餐更是可使用IPLC专线和全部的V2Ray节点，在用户网络条件允许的情况下，所有节点均可流畅观看 8K 视频，在网络敏感时期（每年的 6 月或 10 月）也不会受到影响。
 
@@ -54,8 +54,9 @@ Blinkload 自带 Windows/Mac/Linux/路由器/TV 等多平台使用教程。
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E6%95%99%E7%A8%8B.png)
 
-而且教程文档都非常简洁明了，几步即可完成配置。
+**而且教程文档都非常简洁明了，几步即可完成配置。**
 
+![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.png)
 
 Blinkload 还支持 SSR/Surge/Clash/Surfboard 订阅，方便在不同平台之间共通使用。
 
