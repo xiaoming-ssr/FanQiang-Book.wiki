@@ -19,7 +19,7 @@ Blinkload 自己开发的客户端和面板，将 SS/SSR/V2Ray 的配置操作�
 
 # 二、Blinkload 注册
 
-点击打开 **[Blinkload 官网](http://1t.click/b9p7)**
+点击打开 **[Blinkload 官网](https://blinkload.to/aff/ICuP)**
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E9%A6%96%E9%A1%B5.png)
 
