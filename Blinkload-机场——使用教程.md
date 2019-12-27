@@ -1,6 +1,6 @@
 ## 这是为新手用户准备的 Blinkload 机场使用教程
 
-**无法加载图片访问：http://1t.click/b9pH**
+**无法加载图片访问：https://shimo.im/docs/Hydt3dQGQYrXGt3X**
 
 
 
@@ -81,6 +81,11 @@ YouTube 油管 4K 和 8K 视频测速，极速流畅、不卡顿
 
 # 六、疑问
 
-有任何疑问请转移至Github 提 issues
+有任何疑问 issues 讨论
 
-**https://Git.io/Je1U3**
+**本页短网址：**
+
+**https://Git.io/JeNkt**
+
+
+
