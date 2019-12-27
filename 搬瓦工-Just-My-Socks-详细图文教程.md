@@ -1,6 +1,6 @@
 这是为新手用户准备的搬瓦工 Just My Socks 详细图文购买教程
 
-**无法加载图片访问备用链接：http://1t.click/bsae**
+**无法加载图片访问备用链接：https://shimo.im/docs/PCTCCVrvGK8qXVkV**
 
 </br>
 </br>
@@ -145,3 +145,10 @@ OK，此时你可以配置 Shadowsocks 来使用了，感受一下 CN2 GIA 的�
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/jms/11.png)
 
+
+
+***
+
+**本页短网址：**
+
+**https://git.io/JeNks**
