@@ -44,7 +44,7 @@ Just My Socks 是搬瓦工官网刚推出的 shdowsocks 机场
 
 # 二、Just My Socks 注册
 
-点击打开 **[Just My Socks 官网](https://justmysocks.net/members/aff.php?aff=536)**
+点击打开 **[Just My Socks 官网](https://justmysocks2.net/members/aff.php?aff=536)**
 
 先选择语言为中文，然后点击 **Browse ALL**
 
@@ -60,7 +60,7 @@ Just My Socks 是搬瓦工官网刚推出的 shdowsocks 机场
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/jms/3.png)
 
-输入 [ Just My Socks 优惠码](https://justmysocks.net/members/aff.php?aff=536)（JMS9272283） 点击检验代码 可享受 5.2% 的折扣
+输入 [ Just My Socks 优惠码](https://justmysocks2.net/members/aff.php?aff=536)（JMS9272283） 点击检验代码 可享受 5.2% 的折扣
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/jms/4.png)
 
@@ -72,7 +72,7 @@ Just My Socks 是搬瓦工官网刚推出的 shdowsocks 机场
 
 `**提醒：**如果点击订购之后，没有反应，那是因为人机验证通过不了。。`
 
-那么请先注册一个账号：**[Just My Socks 注册账号及购买](http://1t.click/bsaj)**，之后再购买即可
+那么请先注册一个账号：**[Just My Socks 注册账号及购买](http://suo.im/6fU7a6)**，之后再购买即可
 
 </br>
 </br>
