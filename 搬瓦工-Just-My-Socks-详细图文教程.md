@@ -44,7 +44,7 @@ Just My Socks 是搬瓦工官网刚推出的 shdowsocks 机场
 
 # 二、Just My Socks 注册
 
-点击打开 **[Just My Socks 官网](https://justmysocks2.net/members/aff.php?aff=536)**
+点击打开 **[Just My Socks 官网](http://suo.im/61Y2qx)**
 
 先选择语言为中文，然后点击 **Browse ALL**
 
@@ -60,7 +60,7 @@ Just My Socks 是搬瓦工官网刚推出的 shdowsocks 机场
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/jms/3.png)
 
-输入 [ Just My Socks 优惠码](https://justmysocks2.net/members/aff.php?aff=536)（JMS9272283） 点击检验代码 可享受 5.2% 的折扣
+输入 [ Just My Socks 优惠码](http://suo.im/61Y2qx)（JMS9272283） 点击检验代码 可享受 5.2% 的折扣
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/jms/4.png)
 
@@ -110,7 +110,9 @@ OK，此时你可以配置 Shadowsocks 来使用了，感受一下 CN2 GIA 的�
 
 #  三、Just My Socks 使用
 
-下载连接客户端
+下载连接客户端（建议到just my socks 官网知识库 Software download links 文章下载）
+
+**现已启用v2ray节点，连接v2ray节点需要下载v2ray客户端，配置方法也是一样的，扫描二维码或者剪切板导入，jms官网有下载链接**
 
 **[Windows 版](https://justmysocks1.net/members/dist/windows-shadowsocks-4.1.6.zip)**    直达链接
 
