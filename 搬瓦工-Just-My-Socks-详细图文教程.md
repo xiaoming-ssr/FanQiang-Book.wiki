@@ -114,13 +114,13 @@ OK，此时你可以配置 Shadowsocks 来使用了，感受一下 CN2 GIA 的�
 
 **现已启用v2ray节点，连接v2ray节点需要下载v2ray客户端，配置方法也是一样的，扫描二维码或者剪切板导入，jms官网有下载链接**
 
-**[Windows 版](https://justmysocks1.net/members/dist/windows-shadowsocks-4.1.6.zip)**    直达链接
+**[Windows 版](https://justmysocks3.net/members/dist/windows-shadowsocks-4.1.6.zip)**    直达链接
 
-**[安卓 版](https://justmysocks1.net/members/dist/com.github.shadowsocks-4.7.4.apk)**       直达链接
+**[安卓 版](https://justmysocks3.net/members/dist/com.github.shadowsocks-4.7.4.apk)**       直达链接
 
-**[IOS 版](https://justmysocks1.net/members/dist/ios-potatso-lite-2.4.0.ipa)**        直达
+**[IOS 版](https://justmysocks3.net/members/dist/ios-potatso-lite-2.4.0.ipa)**        直达
 
-**[Mac 版](https://justmysocks1.net/members/dist/osx-shadowsocksx-ng.app.1.8.2.zip)**         直达
+**[Mac 版](https://justmysocks3.net/members/dist/osx-shadowsocksx-ng.app.1.8.2.zip)**         直达
 
 
 下载完解压打开，任务栏会出现一个小飞机的图标，如下图：
