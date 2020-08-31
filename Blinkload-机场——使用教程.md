@@ -1,6 +1,5 @@
 ## 这是为新手用户准备的 Blinkload 机场使用教程
 
-**无法加载图片访问：https://shimo.im/docs/KNdfBLnaDUIgMOPa**
 
 
 
