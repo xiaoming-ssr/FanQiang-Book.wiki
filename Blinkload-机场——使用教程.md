@@ -20,6 +20,8 @@ Blinkload 自己开发的客户端和面板，将 SS/SSR/V2Ray 的配置操作�
 
 点击打开 **[Blinkload 官网](https://blinkload.to/aff/ICuP)**
 
+###### 这里有张图片，若无法加载，右键新窗口打开 https://i.loli.net/2020/12/28/oUa6csO7qCt193u.png
+
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E9%A6%96%E9%A1%B5.png)
 
 都是中文，填写邮箱地址，密码，几秒钟即可搞定。
@@ -45,6 +47,8 @@ Blinkload 目前提供了五类套餐
 
 Blinkload 还配备了独立的运维人员，99%SLA，后台工单14分钟极速反应，有效保障节点稳定性；解锁 Netflix、HBO、Abema、DMM、Happyon、动画疯等流媒体服务。
 
+###### 这里有张图片，若无法加载，右键新窗口打开 https://i.loli.net/2020/12/28/XPd8FrtkiVIO7Bn.png
+
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E9%A6%96%E9%A1%B52.png)
 
 
@@ -53,9 +57,13 @@ Blinkload 还配备了独立的运维人员，99%SLA，后台工单14分钟极�
 
 Blinkload 自带 Windows/Mac/Linux/路由器/TV 等多平台使用教程。
 
+###### 这里有张图片，若无法加载，右键新窗口打开 https://i.loli.net/2020/12/28/eCkaUtP2OXwLD8p.png
+
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E6%95%99%E7%A8%8B.png)
 
 **而且教程文档都非常简洁明了，几步即可完成配置。**
+
+###### 这里有张图片，若无法加载，右键新窗口打开 https://i.loli.net/2020/12/28/Gt4ln57Ai6J9CEN.png
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/%E6%95%99%E7%A8%8B%E6%96%87%E6%A1%A3.png)
 
@@ -66,11 +74,17 @@ Blinkload 还支持 SSR/Surge/Clash/Surfboard 订阅，方便在不同平台之�
 
 YouTube 油管 4K 和 8K 视频测速，极速流畅、不卡顿
 
+###### 这里有2张图片，若无法加载，右键新窗口打开
+https://i.loli.net/2020/12/28/2V41KLvAsdUWtCJ.jpg
+
+https://i.loli.net/2020/12/28/zHtUiml5YC9Irsc.jpg
+
 ![【4K效果】](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/4K%20%E6%92%AD%E6%94%BE%E6%95%88%E6%9E%9C.jpg)
 
 ![【8K效果】](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/8K%20%E6%92%AD%E6%94%BE%E6%95%88%E6%9E%9C-1571927478060.jpg)
 
 各节点的延时、丢包率和速率等
+###### 这里有张图片，若无法加载，右键新窗口打开 https://i.loli.net/2020/12/28/Umseqir8IxNdCZE.jpg
 
 ![](https://github.com/xiaoming-ssr/FanQiang-Book/blob/master/Blinkload/SSRSpeed%20Test.jpg)
 
