@@ -100,7 +100,7 @@ https://i.loli.net/2020/12/28/zHtUiml5YC9Irsc.jpg
 
 **本页短网址：**
 
-**https://Git.io/JeNkt**
+**https://git.io/JLSDF**
 
 
 
