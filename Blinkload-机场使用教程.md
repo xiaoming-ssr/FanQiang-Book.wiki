@@ -1,6 +1,9 @@
 ## 这是为新手用户准备的 Blinkload 机场使用教程
 
 
+# Blinkload 已暂停服务！！！
+# Blinkload 已暂停服务！！！
+# Blinkload 已暂停服务！！！
 
 
 # 一、前言
